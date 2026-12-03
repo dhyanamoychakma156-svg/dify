@@ -1,6 +1,6 @@
 ![cover-v5-optimized](./images/GitHub_README_if.png)
 
-<p align="center">
+<p align="center"> 
   <a href="https://cloud.dify.ai">Dify Cloud</a> ·
   <a href="https://docs.dify.ai/getting-started/install-self-hosted">Self-hosting</a> ·
   <a href="https://docs.dify.ai">Documentation</a> ·
